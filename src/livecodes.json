@@ -1,0 +1,32 @@
+{
+  "title": "DeepAI Code Snippet",
+  "description": "",
+  "head": "<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
+  "htmlAttrs": "lang=\"en\" class=\"\"",
+  "tags": [],
+  "activeEditor": "markup",
+  "markup": {
+    "language": "html",
+    "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"/>\n  <title>Afrivise Ads - Digital Advertising for Africa</title>\n  <style>\n    /* Basic Reset & Styling */\n    body {\n      font-family: Arial, sans-serif;\n      margin: 0;\n      line-height: 1.6;\n      color: #333;\n      background-color: #f4f4f4;\n    }\n\n    header {\n      background-color: #ff6f61;\n      color: #fff;\n      padding: 20px 0;\n      text-align: center;\n    }\n\n    header h1 {\n      margin: 0;\n      font-size: 2.5em;\n    }\n\n    nav {\n      margin-top: 10px;\n    }\n\n    nav a {\n      color: #fff;\n      margin: 0 15px;\n      text-decoration: none;\n      font-weight: bold;\n    }\n\n    nav a:hover {\n      text-decoration: underline;\n    }\n\n    .hero {\n      background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center center/cover;\n      height: 60vh;\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      color: #fff;\n      text-align: center;\n      padding: 0 20px;\n    }\n\n    .hero h2 {\n      font-size: 2.5em;\n      margin-bottom: 20px;\n    }\n\n    .btn {\n      background-color: #fff;\n      color: #ff6f61;\n      padding: 12px 30px;\n      font-size: 1.2em;\n      border: none;\n      cursor: pointer;\n      border-radius: 5px;\n      text-decoration: none;\n    }\n\n    .btn:hover {\n      background-color: #ffe0dc;\n    }\n\n    section {\n      padding: 40px 20px;\n      max-width: 1200px;\n      margin: auto;\n    }\n\n    h3 {\n      color: #ff6f61;\n      margin-bottom: 20px;\n    }\n\n    .cards {\n      display: flex;\n      flex-wrap: wrap;\n      gap: 20px;\n      justify-content: center;\n    }\n\n    .card {\n      background: #fff;\n      padding: 20px;\n      border-radius: 8px;\n      flex: 1 1 300px;\n      box-shadow: 0 2px 8px rgba(0,0,0,0.1);\n    }\n\n    footer {\n      background-color: #333;\n      color: #fff;\n      padding: 20px 0;\n      text-align: center;\n    }\n\n    footer a {\n      color: #fff;\n      text-decoration: underline;\n    }\n\n    @media(max-width: 768px){\n      .cards {\n        flex-direction: column;\n        align-items: center;\n      }\n    }\n  </style>\n</head>\n<body>\n\n<header>\n  <h1>Afrivise Ads</h1>\n  <nav>\n    <a href=\"#services\">Services</a>\n    <a href=\"#portfolio\">Portfolio</a>\n    <a href=\"#casestudies\">Case Studies</a>\n    <a href=\"#about\">About Us</a>\n    <a href=\"#contact\">Contact</a>\n  </nav>\n</header>\n\n<!-- Hero Section -->\n<section class=\"hero\">\n  <div>\n    <h2>Empowering African Brands with Data-Driven Digital Advertising</h2>\n    <a href=\"#contact\" class=\"btn\">Get a Free Consultation</a>\n  </div>\n</section>\n\n<!-- Services Section -->\n<section id=\"services\">\n  <h3>Our Services</h3>\n  <div class=\"cards\">\n    <div class=\"card\">\n      <h4>Social Media Advertising</h4>\n      <p>Target your audience on Facebook, Instagram, TikTok, and LinkedIn with tailored campaigns designed for African markets.</p>\n    </div>\n    <div class=\"card\">\n      <h4>Search Engine Marketing</h4>\n      <p>Increase visibility on Google and other search engines to attract local customers.</p>\n    </div>\n    <div class=\"card\">\n      <h4>Creative Content & Design</h4>\n      <p>Engaging visuals, videos, and copywriting that resonate with regional audiences.</p>\n    </div>\n    <div class=\"card\">\n      <h4>Analytics & Optimization</h4>\n      <p>Data-driven insights to refine campaigns and maximize ROI.</p>\n    </div>\n  </div>\n</section>\n\n<!-- Portfolio Section -->\n<section id=\"portfolio\">\n  <h3>Our Work</h3>\n  <div class=\"cards\">\n    <div class=\"card\">\n      <h4>XYZ Telecom (Kenya)</h4>\n      <p>5G Launch Promotion - 150,000 clicks, 20% conversion rate, ROI of 3x</p>\n    </div>\n    <div class=\"card\">\n      <h4>ABC Bank (Nigeria)</h4>\n      <p>Digital onboarding campaigns - 30% increase in sign-ups</p>\n    </div>\n    <div class=\"card\">\n      <h4>DEF Tourism (South Africa)</h4>\n      <p>Video ads & geo-targeted campaigns - 100,000+ views, increased regional bookings</p>\n    </div>\n  </div>\n</section>\n\n<!-- Case Studies Section -->\n<section id=\"casestudies\">\n  <h3>Success Stories</h3>\n  <div class=\"cards\">\n    <div class=\"card\">\n      <h4>ABC Bank Nigeria</h4>\n      <p>Improved digital onboarding with targeted social media, resulting in a 50% reduction in acquisition costs.</p>\n    </div>\n    <div class=\"card\">\n      <h4>DEF Tourism South Africa</h4>\n      <p>Boosted regional tourism bookings via Facebook & TikTok campaigns, resulting in increased visibility and sales.</p>\n    </div>\n  </div>\n</section>\n\n<!-- About Us -->\n<section id=\"about\">\n  <h3>About Afrivise Ads</h3>\n  <p>At Afrivise Ads, our mission is to empower African brands through innovative, localized digital advertising solutions. With regional expertise and data-driven strategies, we help businesses grow and reach their full potential across the continent.</p>\n</section>\n\n<!-- Contact -->\n<section id=\"contact\">\n  <h3>Contact Us</h3>\n  <p>Ready to grow your brand? Reach out to us for a free consultation.</p>\n  <p><strong>Phone:</strong> +256 778 881259</p>\n  <p><strong>Email:</strong> <a href=\"mailto:afrivise1900@gmail.com\">afrivise1900@gmail.com</a></p>\n  <p><strong>Address:</strong> Kampala, Uganda</p>\n</section>\n\n<!-- Footer -->\n<footer>\n  <p>&copy; 2024 Afrivise Ads. All rights reserved.</p>\n  <p>Follow us on  \n    <a href=\"#\">Facebook</a>, \n    <a href=\"#\">Twitter</a>, \n    <a href=\"#\">LinkedIn</a>\n  </p>\n</footer>\n\n</body>\n</html>"
+  },
+  "style": {
+    "language": "css",
+    "content": ""
+  },
+  "script": {
+    "language": "javascript",
+    "content": ""
+  },
+  "stylesheets": [],
+  "scripts": [],
+  "cssPreset": "",
+  "processors": [],
+  "customSettings": {},
+  "imports": {},
+  "types": {},
+  "tests": {
+    "language": "typescript",
+    "content": ""
+  },
+  "version": "46"
+}
